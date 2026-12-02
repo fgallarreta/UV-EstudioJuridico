@@ -128,7 +128,12 @@ function ServiceDetail({ service }: { service: Service }) {
             <small>Abogados · Mat. Prof. 12345</small>
           </a>
           <a className="header-logo" href="./#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
-            <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            <span className="header-logo-mark" aria-hidden="true">
+              <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            </span>
+            <span className="header-logo-wordmark" aria-hidden="true">
+              <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            </span>
           </a>
           <a className="header-cta" href="./#servicios">
             Volver
@@ -209,7 +214,7 @@ function ServiceDetail({ service }: { service: Service }) {
           <a
             className="button button-light"
             href={`https://wa.me/5492494382895?text=${encodeURIComponent(
-              `Hola, quisiera hacer una consulta sobre ${service.title}.`,
+              `Hola, encontré el estudio en la página web y quisiera hacer una consulta sobre ${service.title}.`,
             )}`}
             target="_blank"
             rel="noreferrer"
@@ -232,7 +237,7 @@ function ServiceDetail({ service }: { service: Service }) {
       <a
         className="whatsapp-float"
         href={`https://wa.me/5492494382895?text=${encodeURIComponent(
-          `Hola, quisiera hacer una consulta sobre ${service.title}.`,
+          `Hola, encontré el estudio en la página web y quisiera hacer una consulta sobre ${service.title}.`,
         )}`}
         target="_blank"
         rel="noreferrer"
@@ -250,13 +255,166 @@ function ServiceDetail({ service }: { service: Service }) {
   );
 }
 
-export default function App() {
-  const selectedService = services.find(
-    (service) => service.slug === new URLSearchParams(window.location.search).get("servicio"),
+function AboutView() {
+  const whatsappHref = `https://wa.me/5492494382895?text=${encodeURIComponent(
+    "Hola, encontré el estudio en la página web y quisiera hacer una consulta.",
+  )}`;
+
+  return (
+    <div className="app-shell detail-page">
+      <header className="site-header detail-site-header">
+        <div className="header-main">
+          <a className="lawyer-id" href="./#inicio" aria-label="Volver al inicio">
+            <span>Urbano Vitolo</span>
+            <small>Abogados · Mat. Prof. 12345</small>
+          </a>
+          <a className="header-logo" href="./#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
+            <span className="header-logo-mark" aria-hidden="true">
+              <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            </span>
+            <span className="header-logo-wordmark" aria-hidden="true">
+              <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            </span>
+          </a>
+          <a className="header-cta" href="./#inicio">
+            Inicio
+            <Arrow />
+          </a>
+        </div>
+        <nav className="main-nav" aria-label="Navegación principal">
+          <a href="./#inicio">Página principal</a>
+          <a href="./#servicios">Servicios</a>
+          <a href="?vista=nosotros" aria-current="page">Nosotros</a>
+          <a href="./#contacto">Contacto</a>
+          <a href="./#preguntas">Preguntas frec.</a>
+        </nav>
+      </header>
+
+      <main>
+        <section className="detail-hero about-page-hero">
+          <a className="detail-back" href="./#inicio">
+            <span>←</span> Página principal
+          </a>
+          <div className="detail-hero-grid">
+            <div>
+              <p className="eyebrow">Estudio Jurídico</p>
+              <h1>Urbano Vitolo</h1>
+            </div>
+            <p>Tobias Urbano y Enzo Vitolo · Abogados</p>
+          </div>
+          <div className="detail-outline-number" aria-hidden="true">UV</div>
+        </section>
+
+        <section className="about-welcome">
+          <div className="about-welcome-heading">
+            <p className="section-label">Bienvenidos</p>
+            <h2>Una misma vocación: acompañarte y defender tus derechos.</h2>
+          </div>
+          <div className="about-welcome-copy">
+            <p>Saludos y bienvenidos al sitio web de nuestro estudio.</p>
+            <p>
+              Somos los Dres. Tobias Urbano y Enzo Vitolo. Nos conocimos como compañeros en la Facultad de Derecho,
+              compartimos los mismos valores y una visión común; somos apasionados del Derecho.
+            </p>
+            <p>
+              El ejercicio de la profesión nos llevó a trabajar juntos. Nuestra dinámica de trabajo y la vocación
+              por resolver conflictos nos impulsaron a continuar compartiendo este camino profesional.
+            </p>
+            <p>
+              Comprendemos que, a través de la profesión, podemos transformar la vida y la realidad de las personas
+              frente a las injusticias y la invisibilización de sus derechos.
+            </p>
+            <p>
+              El Derecho rige la vida de las personas desde el nacimiento hasta el fallecimiento. Muchas veces, el
+              desconocimiento de la ley da lugar a aprovechamientos injustos; por eso, estamos para ayudarte y
+              acompañarte a sortear los obstáculos que se presenten.
+            </p>
+          </div>
+        </section>
+
+        <section className="about-people" aria-label="Abogados del estudio">
+          <article className="about-person">
+            <p className="section-label">Abogado</p>
+            <h2>Enzo Vitolo</h2>
+            <p className="about-person-role">Colegio de Abogados de Azul · Tomo XII, Folio 141</p>
+            <p>
+              Ejerce libremente la profesión de abogado como matriculado en la Provincia de Buenos Aires por el
+              Colegio de Abogados de Azul con el Tomo XII Folio 141.
+            </p>
+            <p>
+              Es Diplomado en Gestión Jurídica Municipal por la Asesoría General de Gobierno de la Provincia de
+              Buenos Aires y se desempeña como asesor legal de la Secretaría Legal y Técnica de la Municipalidad
+              de Tandil desde el año 2023, colaborando y asesorando a diversas áreas del organismo público.
+            </p>
+            <p>
+              Cuenta con formación pedagógica y desarrolla tareas vinculadas a la docencia en la Facultad de
+              Ciencias Jurídicas de la Universidad Fasta de Tandil en las áreas de Derecho Romano, Derecho
+              Ambiental y de los Recursos Naturales y Derecho Internacional Público.
+            </p>
+            <p>
+              En la misma casa de estudios produce actividades de extensión universitaria y de investigación
+              jurídica de interés con producciones y publicaciones en diversas revistas de Derecho nacionales e
+              internacionales.
+            </p>
+          </article>
+          <article className="about-person">
+            <p className="section-label">Abogado</p>
+            <h2>Tobias Urbano</h2>
+            <p className="about-person-role">Abogado · Estudio Jurídico Urbano Vitolo</p>
+            <p>
+              Se conoció con Enzo Vitolo como compañero en la Facultad de Derecho. Comparten valores, una visión
+              común y la pasión por el Derecho.
+            </p>
+            <p>
+              La dinámica de trabajo y la vocación por resolver conflictos los llevaron a continuar juntos este
+              camino profesional, acompañando a las personas ante las injusticias y en la defensa de sus derechos.
+            </p>
+          </article>
+        </section>
+
+        <section className="detail-cta">
+          <p className="section-label">Primera consulta</p>
+          <h2>Conversemos sobre tu caso.</h2>
+          <p>Escribinos desde la página y contanos cómo podemos ayudarte.</p>
+          <a className="button button-light" href={whatsappHref} target="_blank" rel="noreferrer">
+            Consultar por WhatsApp
+            <Arrow />
+          </a>
+        </section>
+      </main>
+
+      <footer>
+        <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="Urbano Vitolo Estudio Jurídico" />
+        <div>
+          <p>Urbano Vitolo · Estudio Jurídico</p>
+          <small>Asesoramiento legal con compromiso y cercanía.</small>
+        </div>
+        <a className="footer-back" href="./#inicio">Volver al inicio</a>
+      </footer>
+
+      <a className="whatsapp-float" href={whatsappHref} target="_blank" rel="noreferrer" aria-label="Consultar por WhatsApp">
+        <span className="whatsapp-label">
+          <strong>¿Necesitás ayuda?</strong>
+          Escribinos
+        </span>
+        <span className="whatsapp-icon">
+          <WhatsAppIcon />
+        </span>
+      </a>
+    </div>
   );
+}
+
+export default function App() {
+  const query = new URLSearchParams(window.location.search);
+  const selectedService = services.find((service) => service.slug === query.get("servicio"));
 
   if (selectedService) {
     return <ServiceDetail service={selectedService} />;
+  }
+
+  if (query.get("vista") === "nosotros") {
+    return <AboutView />;
   }
 
   return (
@@ -268,7 +426,12 @@ export default function App() {
             <small>Abogados · Mat. Prof. 12345</small>
           </a>
           <a className="header-logo" href="#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
-            <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            <span className="header-logo-mark" aria-hidden="true">
+              <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            </span>
+            <span className="header-logo-wordmark" aria-hidden="true">
+              <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+            </span>
           </a>
           <a className="header-cta" href="#contacto">
             Consultar
@@ -278,7 +441,7 @@ export default function App() {
         <nav className="main-nav" aria-label="Navegación principal">
           <a href="#inicio">Página principal</a>
           <a href="#servicios">Servicio jurídico</a>
-          <a href="#nosotros">Nosotros</a>
+          <a href="?vista=nosotros">Nosotros</a>
           <a href="#contacto">Contacto</a>
           <a href="#preguntas">Preguntas frec.</a>
         </nav>
@@ -313,22 +476,6 @@ export default function App() {
           <div className="scroll-note">
             <span />
             Deslizá para conocer más
-          </div>
-        </section>
-
-        <section className="intro" id="nosotros">
-          <p className="section-label">Nuestro compromiso</p>
-          <div className="intro-grid">
-            <h2>Tu tranquilidad empieza por entender tus opciones.</h2>
-            <div>
-              <p>
-                Creemos en una práctica jurídica humana, directa y responsable. Te explicamos cada paso sin
-                tecnicismos innecesarios para que puedas decidir con confianza.
-              </p>
-              <a className="underlined-link" href="#contacto">
-                Conocé cómo trabajamos <Arrow />
-              </a>
-            </div>
           </div>
         </section>
 
@@ -371,7 +518,9 @@ export default function App() {
           </div>
           <a
             className="button button-dark"
-            href="https://wa.me/5492494382895?text=Hola%2C%20quisiera%20hacer%20una%20consulta."
+            href={`https://wa.me/5492494382895?text=${encodeURIComponent(
+              "Hola, encontré el estudio en la página web y quisiera hacer una consulta.",
+            )}`}
             target="_blank"
             rel="noreferrer"
           >
@@ -422,7 +571,9 @@ export default function App() {
 
       <a
         className="whatsapp-float"
-        href="https://wa.me/5492494382895?text=Hola%2C%20quisiera%20hacer%20una%20consulta."
+        href={`https://wa.me/5492494382895?text=${encodeURIComponent(
+          "Hola, encontré el estudio en la página web y quisiera hacer una consulta.",
+        )}`}
         target="_blank"
         rel="noreferrer"
         aria-label="Consultar por WhatsApp"
