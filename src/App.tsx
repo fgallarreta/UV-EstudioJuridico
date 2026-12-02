@@ -208,7 +208,7 @@ function ServiceDetail({ service }: { service: Service }) {
           <p>Una orientación a tiempo puede hacer la diferencia.</p>
           <a
             className="button button-light"
-            href={`https://wa.me/5491100000000?text=${encodeURIComponent(
+            href={`https://wa.me/5492494382895?text=${encodeURIComponent(
               `Hola, quisiera hacer una consulta sobre ${service.title}.`,
             )}`}
             target="_blank"
@@ -231,7 +231,7 @@ function ServiceDetail({ service }: { service: Service }) {
 
       <a
         className="whatsapp-float"
-        href={`https://wa.me/5491100000000?text=${encodeURIComponent(
+        href={`https://wa.me/5492494382895?text=${encodeURIComponent(
           `Hola, quisiera hacer una consulta sobre ${service.title}.`,
         )}`}
         target="_blank"
@@ -371,7 +371,7 @@ export default function App() {
           </div>
           <a
             className="button button-dark"
-            href="https://wa.me/5491100000000?text=Hola%2C%20quisiera%20hacer%20una%20consulta."
+            href="https://wa.me/5492494382895?text=Hola%2C%20quisiera%20hacer%20una%20consulta."
             target="_blank"
             rel="noreferrer"
           >
@@ -422,7 +422,7 @@ export default function App() {
 
       <a
         className="whatsapp-float"
-        href="https://wa.me/5491100000000?text=Hola%2C%20quisiera%20hacer%20una%20consulta."
+        href="https://wa.me/5492494382895?text=Hola%2C%20quisiera%20hacer%20una%20consulta."
         target="_blank"
         rel="noreferrer"
         aria-label="Consultar por WhatsApp"
