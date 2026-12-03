@@ -477,12 +477,16 @@ export default function App() {
               Brindamos el asesoramiento personalizado necesario para tu tranquilidad.
             </p>
             <div className="hero-actions">
-              <a className="button button-light" href="#contacto">
+              <a
+                className="button button-light"
+                href={`https://wa.me/5492494382895?text=${encodeURIComponent(
+                  "Hola, encontré el estudio en la página web y quisiera hacer una consulta.",
+                )}`}
+                target="_blank"
+                rel="noreferrer"
+              >
                 Hacer una consulta
                 <Arrow />
-              </a>
-              <a className="text-link" href="#servicios">
-                Conocer servicios
               </a>
             </div>
           </div>
