@@ -366,14 +366,21 @@ function AboutView() {
           <article className="about-person">
             <p className="section-label">Abogado</p>
             <h2>Tobias Urbano</h2>
-            <p className="about-person-role">Abogado · Estudio Jurídico Urbano Vitolo</p>
+            <p className="about-person-role">Colegio de Abogados de Azul · Tomo XII, Folio 79</p>
             <p>
-              Se conoció con Enzo Vitolo como compañero en la Facultad de Derecho. Comparten valores, una visión
-              común y la pasión por el Derecho.
+              Ejerce libremente la profesión de abogado como matriculado en la Provincia de Buenos Aires por el
+              Colegio de Abogados de Azul con el Tomo XII Folio 79.
             </p>
             <p>
-              La dinámica de trabajo y la vocación por resolver conflictos los llevaron a continuar juntos este
-              camino profesional, acompañando a las personas ante las injusticias y en la defensa de sus derechos.
+              Asimismo, se incorporó como asesor legal de la Secretaría Legal y Técnica de la Municipalidad de
+              Tandil en el año 2024.
+            </p>
+            <p>
+              Realizó diversas capacitaciones vinculadas al Derecho Laboral, con amplios conocimientos en
+              relaciones laborales, accidentes de trabajo y ART.
+            </p>
+            <p>
+              Añadió a su haber capacitaciones en legal-tech y nuevas tecnologías.
             </p>
           </article>
         </section>
