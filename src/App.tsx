@@ -124,8 +124,11 @@ function ServiceDetail({ service }: { service: Service }) {
       <header className="site-header detail-site-header">
         <div className="header-main">
           <a className="lawyer-id" href="./#inicio" aria-label="Volver al inicio">
-            <span>Urbano Vitolo</span>
-            <small>Abogados · Mat. Prof. 12345</small>
+            <span>
+              Urbano · T:XIII F:79
+              <br />
+              Vitolo · T:XIII F:141
+            </span>
           </a>
           <a className="header-logo" href="./#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
             <span className="header-logo-mark" aria-hidden="true">
@@ -265,8 +268,11 @@ function AboutView() {
       <header className="site-header detail-site-header">
         <div className="header-main">
           <a className="lawyer-id" href="./#inicio" aria-label="Volver al inicio">
-            <span>Urbano Vitolo</span>
-            <small>Abogados · Mat. Prof. 12345</small>
+            <span>
+              Urbano · T:XIII F:79
+              <br />
+              Vitolo · T:XIII F:141
+            </span>
           </a>
           <a className="header-logo" href="./#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
             <span className="header-logo-mark" aria-hidden="true">
@@ -286,7 +292,7 @@ function AboutView() {
           <a href="./#servicios">Servicios</a>
           <a href="?vista=nosotros" aria-current="page">Nosotros</a>
           <a href="./#contacto">Contacto</a>
-          <a href="./#preguntas">Preguntas frec.</a>
+          <a href="./#preguntas">Preguntas frecuentes</a>
         </nav>
       </header>
 
@@ -422,8 +428,11 @@ export default function App() {
       <header className="site-header">
         <div className="header-main">
           <a className="lawyer-id" href="#inicio" aria-label="Ir al inicio">
-            <span>Urbano Vitolo</span>
-            <small>Abogados · Mat. Prof. 12345</small>
+            <span>
+              Urbano · T:XIII F:79
+              <br />
+              Vitolo · T:XIII F:141
+            </span>
           </a>
           <a className="header-logo" href="#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
             <span className="header-logo-mark" aria-hidden="true">
@@ -443,7 +452,7 @@ export default function App() {
           <a href="#servicios">Servicio jurídico</a>
           <a href="?vista=nosotros">Nosotros</a>
           <a href="#contacto">Contacto</a>
-          <a href="#preguntas">Preguntas frec.</a>
+          <a href="#preguntas">Preguntas frecuentes</a>
         </nav>
       </header>
 
@@ -453,12 +462,12 @@ export default function App() {
           <div className="hero-content">
             <p className="eyebrow">Estudio jurídico · Atención personalizada</p>
             <h1>
-              Respuestas claras.
+              Cercanía y transparencia.
               <br />
-              <em>Defensa cercana.</em>
+              <span>La defensa que merecés.</span>
             </h1>
             <p className="hero-copy">
-              Escuchamos tu situación, analizamos cada detalle y diseñamos una estrategia legal a tu medida.
+              Brindamos el asesoramiento personalizado necesario para tu tranquilidad.
             </p>
             <div className="hero-actions">
               <a className="button button-light" href="#contacto">
