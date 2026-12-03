@@ -311,13 +311,7 @@ function AboutView() {
             <span>←</span> Página principal
           </a>
           <div className="about-hero-content">
-            <div className="about-hero-heading">
-              <p className="eyebrow">Estudio Jurídico</p>
-              <h1>Urbano Vitolo</h1>
-              <p>Tobias Urbano y Enzo Vitolo · Abogados</p>
-            </div>
             <div className="about-presentation">
-              <h2>Una misma vocación: acompañarte y defender tus derechos.</h2>
               <div className="about-welcome-copy">
                 <p>Saludos y bienvenidos al sitio web de nuestro estudio.</p>
                 <p>
@@ -492,7 +486,9 @@ export default function App() {
         <section className="hero" id="inicio">
           <div className="hero-glow" />
           <div className="hero-content">
-            <p className="eyebrow">Estudio jurídico · Atención personalizada</p>
+            <p className="eyebrow">
+              Estudio jurídico · Atención personalizada · Tandil · J. N. Fernández · Alrededores
+            </p>
             <h1>
               Cercanía y transparencia.
               <br />
@@ -510,7 +506,7 @@ export default function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Hacer una consulta
+                Consulta por WhatsApp
                 <Arrow />
               </a>
             </div>
