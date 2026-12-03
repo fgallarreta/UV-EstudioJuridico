@@ -297,7 +297,7 @@ function AboutView() {
           <a href="./#inicio">Página principal</a>
           <a href="./#servicios">Servicios</a>
           <a href="?vista=nosotros" aria-current="page">Nosotros</a>
-          <a href="./#contacto">Contacto</a>
+          <a href="./#contacto">Mi primera consulta</a>
           <a href="./#preguntas">Preguntas frecuentes</a>
         </nav>
       </header>
@@ -307,9 +307,6 @@ function AboutView() {
           <div className="about-logo-background" aria-hidden="true">
             <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
           </div>
-          <a className="detail-back" href="./#inicio">
-            <span>←</span> Página principal
-          </a>
           <div className="about-hero-content">
             <div className="about-presentation">
               <div className="about-welcome-copy">
@@ -477,7 +474,7 @@ export default function App() {
           <a href="#inicio">Página principal</a>
           <a href="#servicios">Servicio jurídico</a>
           <a href="?vista=nosotros">Nosotros</a>
-          <a href="#contacto">Contacto</a>
+          <a href="#contacto">Mi primera consulta</a>
           <a href="#preguntas">Preguntas frecuentes</a>
         </nav>
       </header>
@@ -490,7 +487,7 @@ export default function App() {
               Estudio jurídico · Atención personalizada · Tandil · J. N. Fernández · Alrededores
             </p>
             <h1>
-              Cercanía y transparencia.
+              Cercanía y Transparencia.
               <br />
               <span>La defensa que merecés.</span>
             </h1>
@@ -553,21 +550,42 @@ export default function App() {
 
         <section className="contact" id="contacto">
           <div>
-            <p className="section-label">Primera consulta</p>
-            <h2>Contanos tu caso.</h2>
-            <p>No hace falta que sepas qué tipo de problema legal tenés. Empecemos por conversar.</p>
+            <h2>¿Cómo es la primera consulta?</h2>
+            <ol className="contact-steps">
+              <li>Te entrevistamos y escuchamos los hechos.</li>
+              <li>Analizamos el derecho aplicable y tus opciones.</li>
+              <li>Producimos un estudio legal exhaustivo y brindamos un diagnóstico.</li>
+              <li>
+                Te explicamos los pasos a seguir y elaboramos un presupuesto para que tomes una decisión fundada y
+                consciente.
+              </li>
+              <li>Te acompañamos durante todo el curso del trámite o del proceso.</li>
+            </ol>
           </div>
-          <a
-            className="button button-dark"
-            href={`https://wa.me/5492494382895?text=${encodeURIComponent(
-              "Hola, encontré el estudio en la página web y quisiera hacer una consulta.",
-            )}`}
-            target="_blank"
-            rel="noreferrer"
-          >
-            Escribinos por WhatsApp
-            <Arrow />
-          </a>
+          <div className="contact-actions">
+            <a
+              className="button button-dark"
+              href={`https://wa.me/5492494382895?text=${encodeURIComponent(
+                "Hola, encontré el estudio en la página web y quisiera hacer una consulta.",
+              )}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Escribinos por WhatsApp
+              <Arrow />
+            </a>
+            <a
+              className="button button-mail"
+              href={`mailto:contacto@urbanovitolo.invalid?subject=${encodeURIComponent(
+                "Consulta desde el sitio web",
+              )}&body=${encodeURIComponent(
+                "Hola, encontré el estudio en la página web y quisiera hacer una consulta.",
+              )}`}
+            >
+              Escribinos por email
+              <Arrow />
+            </a>
+          </div>
         </section>
 
         <section className="faq" id="preguntas">

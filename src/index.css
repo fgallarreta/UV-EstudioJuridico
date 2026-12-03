@@ -919,6 +919,40 @@ footer small {
   justify-self: center;
 }
 
+.app-shell:not(.detail-page) > main > .services {
+  padding-top: 0;
+}
+
+.contact-steps {
+  display: grid;
+  gap: 12px;
+  max-width: 760px;
+  margin: 24px auto 0;
+  padding-left: 0;
+  list-style: disc inside;
+  color: #385048;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  justify-self: center;
+}
+
+.button-mail {
+  background: transparent;
+  color: var(--ink);
+}
+
+.button-mail:hover {
+  background: var(--ink);
+  color: white;
+}
+
 .app-shell.detail-page .about-page-hero {
   display: block;
   min-height: 0;
