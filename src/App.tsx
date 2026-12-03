@@ -362,7 +362,7 @@ function AboutView() {
             <p>
               Cuenta con formación pedagógica y desarrolla tareas vinculadas a la docencia en la Facultad de
               Ciencias Jurídicas de la Universidad Fasta de Tandil en las áreas de Derecho Romano, Derecho
-              Ambiental y de los Recursos Naturales y Derecho Internacional Público.
+              Ambiental y de los Recursos Naturales y Derecho Internacional Privado.
             </p>
             <p>
               En la misma casa de estudios produce actividades de extensión universitaria y de investigación
