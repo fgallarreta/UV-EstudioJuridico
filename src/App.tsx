@@ -124,10 +124,13 @@ function ServiceDetail({ service }: { service: Service }) {
       <header className="site-header detail-site-header">
         <div className="header-main">
           <a className="lawyer-id" href="./#inicio" aria-label="Volver al inicio">
-            <span>
-              Urbano · T:XIII F:79
-              <br />
-              Vitolo · T:XIII F:141
+            <span className="lawyer-id-person">
+              <span>Urbano</span>
+              <small>T:XIII F:79</small>
+            </span>
+            <span className="lawyer-id-person">
+              <span>Vitolo</span>
+              <small>T:XIII F:141</small>
             </span>
           </a>
           <a className="header-logo" href="./#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
@@ -268,10 +271,13 @@ function AboutView() {
       <header className="site-header detail-site-header">
         <div className="header-main">
           <a className="lawyer-id" href="./#inicio" aria-label="Volver al inicio">
-            <span>
-              Urbano · T:XIII F:79
-              <br />
-              Vitolo · T:XIII F:141
+            <span className="lawyer-id-person">
+              <span>Urbano</span>
+              <small>T:XIII F:79</small>
+            </span>
+            <span className="lawyer-id-person">
+              <span>Vitolo</span>
+              <small>T:XIII F:141</small>
             </span>
           </a>
           <a className="header-logo" href="./#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
@@ -298,51 +304,58 @@ function AboutView() {
 
       <main>
         <section className="detail-hero about-page-hero">
+          <div className="about-logo-background" aria-hidden="true">
+            <img src={`${import.meta.env.BASE_URL}urbano-vitolo-logo-transparent.png`} alt="" />
+          </div>
           <a className="detail-back" href="./#inicio">
             <span>←</span> Página principal
           </a>
-          <div className="detail-hero-grid">
-            <div>
+          <div className="about-hero-content">
+            <div className="about-hero-heading">
               <p className="eyebrow">Estudio Jurídico</p>
               <h1>Urbano Vitolo</h1>
+              <p>Tobias Urbano y Enzo Vitolo · Abogados</p>
             </div>
-            <p>Tobias Urbano y Enzo Vitolo · Abogados</p>
-          </div>
-          <div className="detail-outline-number" aria-hidden="true">UV</div>
-        </section>
-
-        <section className="about-welcome">
-          <div className="about-welcome-heading">
-            <p className="section-label">Bienvenidos</p>
-            <h2>Una misma vocación: acompañarte y defender tus derechos.</h2>
-          </div>
-          <div className="about-welcome-copy">
-            <p>Saludos y bienvenidos al sitio web de nuestro estudio.</p>
-            <p>
-              Somos los Dres. Tobias Urbano y Enzo Vitolo. Nos conocimos como compañeros en la Facultad de Derecho,
-              compartimos los mismos valores y una visión común; somos apasionados del Derecho.
-            </p>
-            <p>
-              El ejercicio de la profesión nos llevó a trabajar juntos. Nuestra dinámica de trabajo y la vocación
-              por resolver conflictos nos impulsaron a continuar compartiendo este camino profesional.
-            </p>
-            <p>
-              Comprendemos que, a través de la profesión, podemos transformar la vida y la realidad de las personas
-              frente a las injusticias y la invisibilización de sus derechos.
-            </p>
-            <p>
-              El Derecho rige la vida de las personas desde el nacimiento hasta el fallecimiento. Muchas veces, el
-              desconocimiento de la ley da lugar a aprovechamientos injustos; por eso, estamos para ayudarte y
-              acompañarte a sortear los obstáculos que se presenten.
-            </p>
+            <div className="about-presentation">
+              <h2>Una misma vocación: acompañarte y defender tus derechos.</h2>
+              <div className="about-welcome-copy">
+                <p>Saludos y bienvenidos al sitio web de nuestro estudio.</p>
+                <p>
+                  Somos los Dres. Tobias Urbano y Enzo Vitolo. Nos conocimos como compañeros en la Facultad de Derecho,
+                  compartimos los mismos valores y una visión común; somos apasionados del Derecho.
+                </p>
+                <p>
+                  El ejercicio de la profesión nos llevó a trabajar juntos. Nuestra dinámica de trabajo y la vocación
+                  por resolver conflictos nos impulsaron a continuar compartiendo este camino profesional.
+                </p>
+                <p>
+                  Comprendemos que, a través de la profesión, podemos transformar la vida y la realidad de las personas
+                  frente a las injusticias y la invisibilización de sus derechos.
+                </p>
+                <p>
+                  El Derecho rige la vida de las personas desde el nacimiento hasta el fallecimiento. Muchas veces, el
+                  desconocimiento de la ley da lugar a aprovechamientos injustos; por eso, estamos para ayudarte y
+                  acompañarte a sortear los obstáculos que se presenten.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
         <section className="about-people" aria-label="Abogados del estudio">
           <article className="about-person">
-            <p className="section-label">Abogado</p>
-            <h2>Enzo Vitolo</h2>
-            <p className="about-person-role">Colegio de Abogados de Azul · Tomo XII, Folio 141</p>
+            <div className="about-person-header">
+              <img
+                className="about-person-photo"
+                src={`${import.meta.env.BASE_URL}fotoEnzo.jpeg`}
+                alt="Enzo Vitolo"
+              />
+              <div>
+                <p className="section-label">Abogado</p>
+                <h2>Enzo Vitolo</h2>
+                <p className="about-person-role">Colegio de Abogados de Azul · Tomo XII, Folio 141</p>
+              </div>
+            </div>
             <p>
               Ejerce libremente la profesión de abogado como matriculado en la Provincia de Buenos Aires por el
               Colegio de Abogados de Azul con el Tomo XII Folio 141.
@@ -364,9 +377,18 @@ function AboutView() {
             </p>
           </article>
           <article className="about-person">
-            <p className="section-label">Abogado</p>
-            <h2>Tobias Urbano</h2>
-            <p className="about-person-role">Colegio de Abogados de Azul · Tomo XII, Folio 79</p>
+            <div className="about-person-header">
+              <img
+                className="about-person-photo"
+                src={`${import.meta.env.BASE_URL}fotoTobias.jpeg`}
+                alt="Tobias Urbano"
+              />
+              <div>
+                <p className="section-label">Abogado</p>
+                <h2>Tobias Urbano</h2>
+                <p className="about-person-role">Colegio de Abogados de Azul · Tomo XII, Folio 79</p>
+              </div>
+            </div>
             <p>
               Ejerce libremente la profesión de abogado como matriculado en la Provincia de Buenos Aires por el
               Colegio de Abogados de Azul con el Tomo XII Folio 79.
@@ -435,10 +457,13 @@ export default function App() {
       <header className="site-header">
         <div className="header-main">
           <a className="lawyer-id" href="#inicio" aria-label="Ir al inicio">
-            <span>
-              Urbano · T:XIII F:79
-              <br />
-              Vitolo · T:XIII F:141
+            <span className="lawyer-id-person">
+              <span>Urbano</span>
+              <small>T:XIII F:79</small>
+            </span>
+            <span className="lawyer-id-person">
+              <span>Vitolo</span>
+              <small>T:XIII F:141</small>
             </span>
           </a>
           <a className="header-logo" href="#inicio" aria-label="Urbano Vitolo Estudio Jurídico">
